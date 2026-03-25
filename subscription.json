@@ -1,0 +1,32 @@
+{
+  "servers": [
+    {
+      "name": "ФОРТУНА VPN",
+      "protocol": "vless",
+      "address": "51.250.82.62",
+      "port": 443,
+      "uuid": "ab9e0bf6-a99a-43aa-a78a-59b9cd298731",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "security": "reality",
+      "sni": "ads.x5.ru",
+      "publicKey": "J5ITJbg5FQFembAfkogKHHQB6DigsFXQxK7xu-QMWUs",
+      "fingerprint": "chrome",
+      "shortId": "a20d3ed244c76426"
+    },
+    {
+      "name": "Yandex #122",
+      "protocol": "vless",
+      "address": "81.200.150.175",
+      "port": 443,
+      "uuid": "8e8bfc68-e940-4df8-8224-d587f7b0006e",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "security": "reality",
+      "sni": "api.yandex.ru",
+      "publicKey": "X9ERd_UcTNJNxh--fvBHyhfJ3L_l3E__AD5PmpnJTiA",
+      "fingerprint": "chrome",
+      "shortId": "dff09e22f2a68fe1"
+    }
+  ]
+}
